@@ -1,0 +1,5 @@
+# Build-Skripte nicht veroeffentlichen
+_*.py
+# Bild-Originale (durch optimierte .jpg ersetzt), Logos behalten
+assets/*.png
+!assets/logo-*.png

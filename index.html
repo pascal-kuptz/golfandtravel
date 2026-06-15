@@ -1,0 +1,79 @@
+<!doctype html><html lang='de-CH'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>golfandtravel.ch Newsletter-Mockups</title><style>
+*{box-sizing:border-box;}
+body{margin:0;background:#e7ebe7;font-family:'Helvetica Neue',Arial,sans-serif;color:#2b2b2b;line-height:1.55;-webkit-font-smoothing:antialiased;}
+.page{padding:26px 12px 48px;}
+.wrap{max-width:600px;margin:0 auto;background:#fff;box-shadow:0 12px 40px rgba(0,0,0,.16);border-radius:16px;overflow:hidden;}
+.subjectbar{padding:13px 26px;background:#eef2ee;border-bottom:1px solid #e1e6e1;font-size:13px;}
+.subjectbar b{color:#1d1d1d;}
+.subjectbar .pre{color:#7a7a7a;}
+
+.hero{position:relative;overflow:hidden;}
+.hero .bg{width:100%;height:430px;object-fit:cover;display:block;}
+.hero .ov{position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,35,18,.42) 0%,rgba(0,0,0,0) 24%,rgba(0,0,0,.05) 48%,rgba(8,26,12,.9) 100%);}
+.hero .logo{position:absolute;top:24px;left:26px;height:40px;width:auto;z-index:3;filter:drop-shadow(0 2px 8px rgba(0,0,0,.55));}
+.hero .badge{position:absolute;top:28px;right:26px;z-index:3;background:rgba(255,255,255,.16);backdrop-filter:blur(4px);border:1px solid rgba(255,255,255,.4);color:#fff;font-size:11px;font-weight:700;letter-spacing:1px;padding:7px 13px;border-radius:30px;text-transform:uppercase;}
+.hero .hc{position:absolute;left:0;right:0;bottom:0;padding:0 28px 58px;z-index:3;}
+.hero .kick{font-size:12px;letter-spacing:3px;text-transform:uppercase;color:#bff0bf;font-weight:700;margin:0 0 10px;text-shadow:0 1px 8px rgba(0,0,0,.6);}
+.hero h1{font-family:Georgia,'Times New Roman',serif;font-size:42px;line-height:1.06;margin:0 0 12px;background:linear-gradient(95deg,#ffffff 0%,#e4f7e4 50%,#9fe79f 100%);-webkit-background-clip:text;background-clip:text;color:transparent;}
+.hero .sub{font-size:16px;color:#eef6ee;margin:0;max-width:86%;text-shadow:0 1px 10px rgba(0,0,0,.7);}
+
+/* Gastgeber-Box: schwebt ueber der Hero-Unterkante */
+.anne{display:flex;gap:16px;align-items:flex-start;margin:-34px 22px 6px;position:relative;z-index:6;padding:20px;background:#fff;border-radius:16px;border:1px solid #e6ece6;box-shadow:0 14px 34px rgba(0,0,0,.16);}
+.anne img{width:74px;height:74px;border-radius:50%;object-fit:cover;border:3px solid #217021;flex-shrink:0;box-shadow:0 4px 12px rgba(0,0,0,.12);}
+.anne .at{font-size:14.5px;color:#3c3c3c;line-height:1.58;}
+.anne .at .nm{color:#19713f;font-size:16px;font-weight:700;}
+.anne .at .role{color:#8a8a8a;font-size:12px;font-weight:400;display:block;margin-bottom:9px;}
+
+/* Hauptangebot: klar abgesetzter Block */
+.offer{margin:18px 22px 6px;border-radius:16px;background:linear-gradient(180deg,#ffffff,#f5faf5);border:1px solid #dbe7db;box-shadow:0 8px 24px rgba(0,0,0,.07);overflow:hidden;}
+.offer .oimg{width:100%;height:188px;object-fit:cover;display:block;}
+.offer .obody{padding:22px 24px 24px;}
+.offer .ok{font-size:11px;letter-spacing:2.5px;text-transform:uppercase;color:#217021;font-weight:700;margin:0 0 7px;}
+.offer h2{font-family:Georgia,serif;font-size:25px;color:#1b1b1b;margin:0 0 11px;line-height:1.2;}
+.offer p{font-size:14.5px;color:#444;margin:0 0 14px;}
+.offer ul{margin:0 0 14px;padding:0;list-style:none;}
+.offer li{margin:0 0 9px;font-size:14px;color:#3c3c3c;padding-left:22px;position:relative;}
+.offer li:before{content:'';position:absolute;left:0;top:7px;width:9px;height:9px;border-radius:50%;background:#217021;}
+.offer li b{color:#1b1b1b;}
+.offer .feat{display:flex;align-items:center;gap:9px;font-size:13.5px;font-weight:700;color:#19713f;background:#eef5ee;border-radius:10px;padding:12px 15px;margin:0 0 18px;}
+.offer .feat .fk{color:#217021;font-size:15px;}
+.offerbtn{display:block;background:linear-gradient(95deg,#217021,#19713f);color:#fff !important;text-decoration:none;text-align:center;font-weight:700;font-size:16px;padding:17px 22px;border-radius:12px;box-shadow:0 12px 26px rgba(33,112,33,.34);transition:transform .15s ease,box-shadow .15s ease;}
+.offerbtn:hover{transform:translateY(-2px);box-shadow:0 16px 32px rgba(33,112,33,.45);}
+
+.content{padding:20px 26px 8px;}
+.sech{font-size:12px;letter-spacing:2px;text-transform:uppercase;color:#217021;font-weight:700;margin:24px 0 4px;}
+.mcard{position:relative;border-radius:14px;overflow:hidden;margin:14px 0;box-shadow:0 8px 22px rgba(0,0,0,.1);transition:transform .15s ease;}
+.mcard:hover{transform:translateY(-3px);}
+.mcard .mimg{width:100%;height:200px;object-fit:cover;display:block;}
+.mcard .mov{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 38%,rgba(0,0,0,.82) 100%);}
+.mcard .mc{position:absolute;left:0;right:0;bottom:0;padding:18px 20px;color:#fff;}
+.mcard .mc h3{font-family:Georgia,serif;font-size:21px;margin:0 0 5px;text-shadow:0 1px 8px rgba(0,0,0,.5);}
+.mcard .mc p{font-size:13.5px;margin:0 0 12px;color:#edf2ed;text-shadow:0 1px 6px rgba(0,0,0,.6);}
+.mcard .mc a{display:inline-block;background:rgba(255,255,255,.95);color:#19713f !important;text-decoration:none;font-weight:700;font-size:13px;padding:9px 18px;border-radius:8px;}
+
+.value{background:linear-gradient(180deg,#f3f7f3,#eef4ee);border-left:5px solid #217021;border-radius:12px;padding:18px 20px;margin:22px 0;}
+.value h4{margin:0 0 8px;font-size:16px;color:#19713f;}
+.value p{margin:0 0 8px;font-size:14px;color:#4a4a4a;}
+.value a{display:inline-block;margin-top:6px;color:#034a87;font-size:13px;font-weight:700;text-decoration:none;}
+
+.choice{display:flex;gap:10px;flex-wrap:wrap;margin:16px 0 6px;}
+.choice a{flex:1;min-width:155px;text-align:center;background:#fff;border:2px solid #dde6dd;border-radius:12px;padding:16px 12px;color:#19713f !important;text-decoration:none;font-weight:700;font-size:14px;transition:all .15s ease;}
+.choice a:hover{border-color:#217021;background:#f4f9f4;transform:translateY(-2px);}
+
+.trust{background:linear-gradient(100deg,#19713f,#217021);color:#eafaea;padding:20px 22px;text-align:center;font-size:12.5px;margin-top:14px;}
+.trust span{display:inline-block;margin:4px 11px;white-space:nowrap;}
+.trust .ck{color:#cdf3cd;font-weight:700;margin-right:3px;}
+
+.quote{padding:30px;background:#f6f9f6;border-top:1px solid #e7ece7;position:relative;}
+.quote .qm{font-family:Georgia,serif;font-size:64px;color:#cfe3cf;line-height:.6;position:absolute;left:22px;top:26px;}
+.quote p{font-family:Georgia,serif;font-style:italic;font-size:17px;color:#2b2b2b;margin:0 0 10px;padding-left:34px;}
+.quote .who{font-size:13px;color:#6b6b6b;padding-left:34px;}
+
+.service{padding:18px 26px;text-align:center;font-size:13px;color:#6b6b6b;border-top:1px solid #e7ece7;}
+.service a{color:#217021;font-weight:700;text-decoration:none;}
+.sign{padding:22px 26px 6px;font-size:14.5px;color:#3c3c3c;}
+.sign .nm{color:#1b1b1b;font-weight:700;}
+.sign .ps{color:#7a7a7a;font-size:13px;}
+.footer{padding:22px 26px;background:#222722;color:#9aa39a;font-size:11.5px;text-align:center;line-height:1.7;}
+.footer a{color:#cfe0cf;text-decoration:none;}
+</style></head><body><div class='page'><div style='max-width:600px;margin:0 auto'><img src='assets/logo-golfandtravel.png' style='height:56px;margin:6px 0 16px'><h2 style='font-family:Georgia,serif;color:#1b1b1b;margin:0 0 6px'>Newsletter-Mockups</h2><p style='color:#5a5a5a;font-size:14px;margin:0 0 4px'>Drei HTML-Entwürfe im Branding von golfandtravel.ch. Bilder mit Gemini Imagen 4 generiert, das Persona-Foto ist ein Platzhalter.</p><a href='mockup_1_algarve.html' style='display:block;text-decoration:none;color:inherit;border:1px solid #e1e6e1;border-radius:14px;padding:20px 22px;margin:12px 0;background:#fff;box-shadow:0 6px 18px rgba(0,0,0,.07);transition:transform .15s;' onmouseover="this.style.transform='translateY(-3px)'" onmouseout="this.style.transform='none'"><div style='font-weight:700;color:#217021;font-size:18px'>1. Wochen-Newsletter</div><div style='color:#5a5a5a;font-size:14px;margin-top:5px'>Reiseziel im Mittelpunkt, Algarve im Herbst</div></a><a href='mockup_2_reisezeit.html' style='display:block;text-decoration:none;color:inherit;border:1px solid #e1e6e1;border-radius:14px;padding:20px 22px;margin:12px 0;background:#fff;box-shadow:0 6px 18px rgba(0,0,0,.07);transition:transform .15s;' onmouseover="this.style.transform='translateY(-3px)'" onmouseout="this.style.transform='none'"><div style='font-weight:700;color:#217021;font-size:18px'>2. Mehrwert-Newsletter</div><div style='color:#5a5a5a;font-size:14px;margin-top:5px'>Reisezeit-Kalender, bindet ohne harten Verkauf</div></a><a href='mockup_3_welcome.html' style='display:block;text-decoration:none;color:inherit;border:1px solid #e1e6e1;border-radius:14px;padding:20px 22px;margin:12px 0;background:#fff;box-shadow:0 6px 18px rgba(0,0,0,.07);transition:transform .15s;' onmouseover="this.style.transform='translateY(-3px)'" onmouseout="this.style.transform='none'"><div style='font-weight:700;color:#217021;font-size:18px'>3. Begrüssungsmail</div><div style='color:#5a5a5a;font-size:14px;margin-top:5px'>Erste Mail nach der Anmeldung, mit Interessens-Auswahl</div></a></div></div></body></html>
